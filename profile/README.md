@@ -27,6 +27,30 @@ Mockatoo replaces live social providers outside production while keeping your ap
 - **Agent-friendly development** without MFA, proof-of-work, or automated bot detection.
 - **Simple integration** with Better Auth, Auth.js, and existing OAuth flows.
 
+## Get started
+
+### With your agent
+
+Give your agent this prompt:
+
+```text
+Install the Mockatoo skill by running
+`npx skills add mockatoo/connectors --skill mockatoo`. Then run
+`npx -y @mockatoo/mockatoo@latest init` in this app’s directory and follow the
+skill to set up OAuth for local development and E2E tests. Verify sign-in and
+consent denial end to end.
+```
+
+### Manual setup
+
+Run in your app’s directory:
+
+```sh
+npx -y @mockatoo/mockatoo@latest init
+```
+
+It installs your connector and saves test credentials to `.env.local`.
+
 ## Start here
 
 - [Mockatoo connectors](https://github.com/mockatoo/connectors) — open-source Better Auth and Auth.js connectors, examples, and docs.
